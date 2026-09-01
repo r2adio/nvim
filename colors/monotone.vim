@@ -170,7 +170,7 @@ function s:MonotoneColors(color, secondary_hue_offset, emphasize_comments, empha
 	" Highlighted syntax items
 	call s:HiFG('Comment', a:emphasize_comments ? s:color_hl_2 : s:color_bright_1, 243, 'italic')
 	call s:HiFG('String', s:color_bright_2, 247, 'NONE')
-	call s:Hi('EndOfBuffer', s:color_eob, 'NONE', 95, 'NONE', 'NONE')
+  call s:Hi('EndOfBuffer', s:color_bright_0, 'NONE', 240, 'NONE', 'NONE')
 	call s:Hi('NonText', s:color_nt, 'NONE', 95, 'NONE', 'NONE')
 	call s:Hi('Todo', s:color_hl_2, 'NONE', 214, 'NONE', 'bold,italic')
 	if a:emphasize_whitespace

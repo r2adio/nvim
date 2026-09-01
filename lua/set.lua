@@ -30,9 +30,15 @@ vim.o.tabstop = 2 -- insert 2 spaces for a tab
 
 vim.o.cursorline = false
 vim.o.scrolloff = 8
-vim.o.signcolumn = "yes"
 vim.o.numberwidth = 2 -- number column width (default 4)
 vim.o.guicursor = ""
+-- vim.opt.guicursor = {
+-- 	"n-v-c:hor20",
+-- 	"i-ci:hor20",
+-- 	"r-cr:hor20",
+-- 	"o:hor20",
+-- }
+-- vim.o.guicursor = "a:block-blinkon500-blinkoff500"
 
 vim.o.wrap = false
 vim.o.conceallevel = 1 -- so that `` is visible in markdown files
@@ -69,9 +75,18 @@ vim.opt.wildignore:append({
 	"*/node_modules/*",
 	"*/dist/*",
 	"*/build/*",
-	-- "*/.git/*",
+	"*/.git/*",
 	"*/.cache/*",
 	"*/.next/*",
 	"*.log",
 })
 vim.opt.iskeyword:append("-") -- treat hyphens as part of a word
+
+vim.opt.diffopt = {
+	"internal",
+	"filler", -- Keep sync lines visible
+	"closeoff", -- Turn off diff mode if one window closes
+	"linematch:60", -- Enable precise sub-line matching (Neovim exclusive)
+	"algorithm:histogram", -- Use a smarter diffing algorithm (much better than default)
+	"context:5", -- Number of context lines to show around changes
+}

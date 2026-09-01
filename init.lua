@@ -16,7 +16,7 @@ require("vim._core.ui2").enable({
 		cmd = { height = 0.5 },
 		dialog = { height = 0.5 },
 		msg = { height = 0.5, timeout = 4000 },
-		pager = { height = 0.5 },
+		pager = { height = 1 },
 	},
 })
 
@@ -25,5 +25,5 @@ vim.cmd("packadd nvim.difftool")
 vim.cmd("packadd nvim.undotree")
 
 -- disable netrw plugin
-vim.g.loaded_netrwPlugin = 1
 vim.g.loaded_netrw = 1
+vim.g.loaded_netrwPlugin = 1

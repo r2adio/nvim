@@ -17,13 +17,5 @@ require("conform").setup({
 		nix = { "nixfmt" },
 		http = { "kulala-fmt" },
 	},
-})
-
-vim.api.nvim_create_autocmd("InsertLeave", {
-	callback = function()
-		if vim.bo.buftype ~= "" or vim.api.nvim_buf_get_name(0) == "" then
-			return
-		end
-		require("conform").format({ lsp_fallback = true, async = false, timeout_ms = 1000 })
-	end,
+	format_on_save = { timeout_ms = 500, lsp_format = "fallback" },
 })
