@@ -2,7 +2,7 @@ vim.api.nvim_create_autocmd("TextYankPost", {
 	desc = "Highlight when yanking text",
 	group = vim.api.nvim_create_augroup("kickstart-highlight-yank", { clear = true }),
 	callback = function()
-		vim.highlight.on_yank({ higroup = "IncSearch", timeout = 50 })
+		vim.hl.on_yank({ higroup = "IncSearch", timeout = 50 })
 	end,
 }) --highlight when yanking text
 
@@ -51,14 +51,13 @@ vim.api.nvim_create_autocmd("CompleteChanged", {
 	end,
 }) --style completion documentation window with a border
 
-vim.api.nvim_create_augroup("AutoCreateDirs", { clear = true })
-vim.api.nvim_create_autocmd("BufWritePre", {
-	group = "AutoCreateDirs",
-	pattern = "*",
-	callback = function(ctx)
-		local dir = vim.fn.fnamemodify(ctx.file, ":h")
-		if vim.fn.isdirectory(dir) == 0 then
-			vim.fn.mkdir(dir, "p")
+vim.api.nvim_create_autocmd({ "BufWritePre" }, {
+	group = vim.api.nvim_create_augroup("auto_create_dir", { clear = true }),
+	callback = function(event)
+		if event.match:match("^%w%w+://") then
+			return
 		end
+		local file = vim.loop.fs_realpath(event.match) or event.match
+		vim.fn.mkdir(vim.fn.fnamemodify(file, ":p:h"), "p")
 	end,
-}) -- create missing parent directories, for :e <file>
+}) -- auto create dir when saving a file

@@ -40,10 +40,6 @@
       "rev": "a8dac0b3cf6132c80dc9b18bef36d4cf7a9e1fe6",
       "src": "gh:kristijanhusak/vim-dadbod-completion"
     },
-    "vim-dirvish": {
-      "rev": "4cbf39ce024c57f700c4d5502cc172ea91d69360",
-      "src": "gh:justinmk/vim-dirvish"
-    },
     "vim-fugitive": {
       "rev": "3b753cf8c6a4dcde6edee8827d464ba9b8c4a6f0",
       "src": "gh:tpope/vim-fugitive"
