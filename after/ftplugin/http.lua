@@ -1,6 +1,40 @@
 local ts = vim.treesitter
 local api = vim.api
 
+local function expand_variables(text, vars)
+	return (text:gsub("{{(.-)}}", function(name)
+		name = vim.trim(name)
+		return vars[name] or ("{{" .. name .. "}}")
+	end))
+end
+
+local function collect_variables(root, section, request)
+	local vars = {}
+	for _, sec in ipairs(root:named_children()) do
+		for _, child in ipairs(sec:named_children()) do
+			if child:type() == "variable_declaration" then
+				local name_node = child:field("name")[1]
+				local value_node = child:field("value")[1]
+				if name_node and value_node then
+					local name = ts.get_node_text(name_node, 0)
+					local value = ts.get_node_text(value_node, 0)
+					vars[name] = expand_variables(value, vars)
+				end
+			elseif child == request and sec == section then
+				return vars
+			end
+		end
+		if sec == section then
+			return vars
+		end
+	end
+	return vars
+end
+
+local function has_unresolved_variables(text)
+	return text:find("{{", 1, true) ~= nil
+end
+
 local function format_json(output)
 	local lines = vim.split(output, "\n")
 	local i = 1
@@ -53,7 +87,13 @@ local function run()
 		vim.notify("Request is missing method or URL", vim.log.levels.WARN)
 		return
 	end
-	url = ts.get_node_text(url, 0)
+
+	local vars = collect_variables(root, node, request)
+	url = expand_variables(ts.get_node_text(url, 0), vars)
+	if has_unresolved_variables(url) then
+		vim.notify("Unresolved variable in URL", vim.log.levels.WARN)
+		return
+	end
 
 	local cmd = { "curl", "-isS", "-X", ts.get_node_text(method, 0) }
 	local host
@@ -62,7 +102,11 @@ local function run()
 		local value = header:field("value")[1]
 		if name and value then
 			name = ts.get_node_text(name, 0)
-			value = ts.get_node_text(value, 0)
+			value = expand_variables(ts.get_node_text(value, 0), vars)
+			if has_unresolved_variables(value) then
+				vim.notify("Unresolved variable in header: " .. name, vim.log.levels.WARN)
+				return
+			end
 			table.insert(cmd, "-H")
 			table.insert(cmd, name .. ": " .. value)
 			if name == "Host" then
@@ -73,8 +117,13 @@ local function run()
 
 	local body = request:field("body")[1]
 	if body then
+		local body_text = expand_variables(ts.get_node_text(body, 0), vars)
+		if has_unresolved_variables(body_text) then
+			vim.notify("Unresolved variable in request body", vim.log.levels.WARN)
+			return
+		end
 		table.insert(cmd, "--data-binary")
-		table.insert(cmd, ts.get_node_text(body, 0))
+		table.insert(cmd, body_text)
 	end
 
 	if url:sub(1, 1) == "/" then
