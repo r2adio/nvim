@@ -6,7 +6,7 @@ vim.lsp.enable({
 	"lua_ls",
 	"basedpyright",
 	-- "ruff",
-	"tsgo",
+	"tsc",
 	"tailwind",
 	"emmet_ls",
 	"astro-ls",
