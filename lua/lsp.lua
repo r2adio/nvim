@@ -10,6 +10,7 @@ vim.lsp.enable({
 	"tailwind",
 	"emmet_ls",
 	"astro-ls",
+	"tinymist",
 })
 
 vim.api.nvim_create_autocmd("LspAttach", {
