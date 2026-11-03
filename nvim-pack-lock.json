@@ -5,7 +5,7 @@
       "src": "gh:stevearc/conform.nvim"
     },
     "guh.nvim": {
-      "rev": "943779f7cdb0acee203985ad531fb53ff95d9c8e",
+      "rev": "39df7dc86785539231a04dd61e2b79f280a08ba4",
       "src": "gh:justinmk/guh.nvim"
     },
     "neogen": {
@@ -17,19 +17,19 @@
       "src": "gh:mfussenegger/nvim-dap"
     },
     "nvim-dap-view": {
-      "rev": "e766b3d8acef97e7e8b29f7f421aa4977b9978e1",
+      "rev": "bfaf50b3f513f78d8ab3e5fe02128dda05be4945",
       "src": "gh:igorlfs/nvim-dap-view"
     },
     "nvim-lint": {
-      "rev": "3d55c8f67c6ae5c15e1042571e107c7a3d5c5f4e",
+      "rev": "52107ce2076a27a285af781248e2c59bad817cd0",
       "src": "gh:mfussenegger/nvim-lint"
     },
     "nvim-treesitter": {
-      "rev": "f603a2f4da48728f80257fb5fbb90145fd1dc173",
+      "rev": "04f17886f75416dfdc25374c950a52c63f0e98fe",
       "src": "gh:nvim-treesitter/nvim-treesitter"
     },
     "orgmode": {
-      "rev": "d9cd82d732cf4322100cf2c4c57b285c870bd893",
+      "rev": "08c3ea6ca3745d49435378cddfa93d06e0b39574",
       "src": "gh:nvim-orgmode/orgmode"
     },
     "vim-dadbod": {
@@ -37,7 +37,7 @@
       "src": "gh:tpope/vim-dadbod"
     },
     "vim-dadbod-completion": {
-      "rev": "a8dac0b3cf6132c80dc9b18bef36d4cf7a9e1fe6",
+      "rev": "8c65c6b02e8434e5360fc78097e489c05e899697",
       "src": "gh:kristijanhusak/vim-dadbod-completion"
     },
     "vim-fugitive": {

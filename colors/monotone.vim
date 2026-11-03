@@ -128,7 +128,7 @@ function s:MonotoneColors(color, secondary_hue_offset, emphasize_comments, empha
 	call s:HiBG('CursorO', s:color_hl_3, 39, 'NONE') " Operator-pending cursor
 
 	" UI/special
-	call s:Hi('ColorColumn', 'NONE', s:color_dark_2, 'NONE', 234, 'NONE')
+	call s:Hi('ColorColumn', 'NONE', 'NONE', 'NONE', 'NONE', 'NONE')
 	call s:Hi('CursorLine', 'NONE', s:color_dark_1, 'NONE', 234, 'NONE')
 	call s:Hi('CursorLineNr', s:color_bright_2, s:color_dark_1, 'NONE', 235, 'NONE')
 	call s:Hi('Folded', s:color_normal, s:color_dark_1, 252, 235, 'italic')

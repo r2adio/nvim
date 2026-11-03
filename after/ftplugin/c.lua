@@ -41,3 +41,6 @@ vim.api.nvim_buf_create_user_command(0, "InsertCBreak", function()
 		"raise(SIGINT);",
 	}, "l", true, true)
 end, {})
+
+-- local makeprg value for compiling
+vim.opt_local.makeprg = "gcc -Wall -Wextra % -o %<"
