@@ -90,3 +90,14 @@ vim.opt.diffopt = {
 	"algorithm:histogram", -- Use a smarter diffing algorithm (much better than default)
 	"context:5", -- Number of context lines to show around changes
 }
+
+-- wiki.vim
+vim.g.wiki_root = "~/wiki"
+vim.g.wiki_filetypes = { "txt", "adoc" }
+vim.g.wiki_journal = {
+	date_format = {
+		daily = "%Y/%m/%d",
+		weekly = "%Y/week_%V",
+		monthly = "%Y/%m/summary",
+	},
+}

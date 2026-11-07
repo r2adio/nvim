@@ -8,6 +8,10 @@
       "rev": "39df7dc86785539231a04dd61e2b79f280a08ba4",
       "src": "gh:justinmk/guh.nvim"
     },
+    "lackluster.nvim": {
+      "rev": "70dd682e564784893b984deb51dd5ddd263c8cc7",
+      "src": "gh:slugbyte/lackluster.nvim"
+    },
     "neogen": {
       "rev": "23e7e9f883d01289ebd90e98025acc860ea26366",
       "src": "gh:danymat/neogen"
@@ -28,10 +32,6 @@
       "rev": "04f17886f75416dfdc25374c950a52c63f0e98fe",
       "src": "gh:nvim-treesitter/nvim-treesitter"
     },
-    "orgmode": {
-      "rev": "08c3ea6ca3745d49435378cddfa93d06e0b39574",
-      "src": "gh:nvim-orgmode/orgmode"
-    },
     "vim-dadbod": {
       "rev": "6d1d41da4873a445c5605f2005ad2c68c99d8770",
       "src": "gh:tpope/vim-dadbod"
@@ -47,6 +47,10 @@
     "vim-surround": {
       "rev": "3d188ed2113431cf8dac77be61b842acb64433d9",
       "src": "gh:tpope/vim-surround"
+    },
+    "wiki.vim": {
+      "rev": "da4872ebf49ed1518dd9f40528b1eb2beb174127",
+      "src": "gh:lervag/wiki.vim"
     }
   }
 }
