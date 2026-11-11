@@ -9,7 +9,7 @@
       "src": "gh:neo451/feed.nvim"
     },
     "guh.nvim": {
-      "rev": "39df7dc86785539231a04dd61e2b79f280a08ba4",
+      "rev": "bb67084d8a22ecfe12406c7e9e29b99db382cd6d",
       "src": "gh:justinmk/guh.nvim"
     },
     "image.nvim": {
@@ -29,15 +29,15 @@
       "src": "gh:mfussenegger/nvim-dap"
     },
     "nvim-dap-view": {
-      "rev": "bfaf50b3f513f78d8ab3e5fe02128dda05be4945",
+      "rev": "1c3b9cc295303fc173f24d442739a8557e23e987",
       "src": "gh:igorlfs/nvim-dap-view"
     },
     "nvim-lint": {
-      "rev": "52107ce2076a27a285af781248e2c59bad817cd0",
+      "rev": "6bf29b9dbdad60b38b489b23309c22ba6d4c915a",
       "src": "gh:mfussenegger/nvim-lint"
     },
     "nvim-treesitter": {
-      "rev": "04f17886f75416dfdc25374c950a52c63f0e98fe",
+      "rev": "ff9ed1238a7ddc18bdce65b5ef94e62b441fb5f1",
       "src": "gh:nvim-treesitter/nvim-treesitter"
     },
     "vim-dadbod": {
@@ -57,7 +57,7 @@
       "src": "gh:tpope/vim-surround"
     },
     "wiki.vim": {
-      "rev": "da4872ebf49ed1518dd9f40528b1eb2beb174127",
+      "rev": "3021bec65922dd571631ff3017003f2179a16ec1",
       "src": "gh:lervag/wiki.vim"
     }
   }
