@@ -8,6 +8,10 @@
       "rev": "4d462877da4393510c6771da91c6bdfd0513f455",
       "src": "gh:neo451/feed.nvim"
     },
+    "fzf.vim": {
+      "rev": "fe5f1fd45418c1a4d905f44a59357008058cc789",
+      "src": "gh:junegunn/fzf.vim"
+    },
     "guh.nvim": {
       "rev": "bb67084d8a22ecfe12406c7e9e29b99db382cd6d",
       "src": "gh:justinmk/guh.nvim"
@@ -19,6 +23,10 @@
     "lackluster.nvim": {
       "rev": "70dd682e564784893b984deb51dd5ddd263c8cc7",
       "src": "gh:slugbyte/lackluster.nvim"
+    },
+    "mini.snippets": {
+      "rev": "493cc4678488b6352b54fb722eda739014f65129",
+      "src": "gh:nvim-mini/mini.snippets"
     },
     "neogen": {
       "rev": "23e7e9f883d01289ebd90e98025acc860ea26366",

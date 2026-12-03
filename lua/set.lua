@@ -101,3 +101,7 @@ vim.g.wiki_journal = {
 		monthly = "%Y/%m/summary",
 	},
 }
+
+-- fzf.vim
+vim.g.fzf_layout = { down = "44%" }
+vim.g.fzf_vim = { options = "--no-footer", preview_window = {} }

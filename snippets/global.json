@@ -1,0 +1,167 @@
+{
+  "Timestamp": {
+    "prefix": "ts",
+    "body": "[$CURRENT_YEAR-$CURRENT_MONTH-$CURRENT_DATE]"
+  },
+
+  "Date Heading": {
+    "prefix": "date",
+    "body": "## $CURRENT_YEAR-$CURRENT_MONTH-$CURRENT_DATE"
+  },
+
+  "Time Entry": {
+    "prefix": "time",
+    "body": "[$CURRENT_HOUR:$CURRENT_MINUTE] $0"
+  },
+
+  "Quick Note": {
+    "prefix": "qn",
+    "body": "- ${1:Note}"
+  },
+
+  "TODO": {
+    "prefix": "todo",
+    "body": "- [ ] ${1:Task}"
+  },
+
+  "Done": {
+    "prefix": "done",
+    "body": "- [x] ${1:Completed task}"
+  },
+
+  "Important": {
+    "prefix": "imp",
+    "body": "IMPORTANT: ${1:Important information}"
+  },
+
+  "Warning": {
+    "prefix": "warn",
+    "body": "WARNING: ${1:Warning}"
+  },
+
+  "Reminder": {
+    "prefix": "rem",
+    "body": "REMINDER: ${1:Remember to...}"
+  },
+
+  "Question": {
+    "prefix": "q",
+    "body": "Q: ${1:Question}\nA: $0"
+  },
+
+  "Answer": {
+    "prefix": "ans",
+    "body": "Answer: $0"
+  },
+
+  "Thought": {
+    "prefix": "th",
+    "body": "Thought: ${1:Your thought}"
+  },
+
+  "Idea": {
+    "prefix": "idea",
+    "body": "IDEA: ${1:Idea}\nNext step: $0"
+  },
+
+  "Pros and Cons": {
+    "prefix": "pc",
+    "body": [
+      "Pros:",
+      "- ${1:Advantage}",
+      "",
+      "Cons:",
+      "- ${2:Disadvantage}",
+      "",
+      "Decision: $0"
+    ]
+  },
+
+  "Summary": {
+    "prefix": "sum",
+    "body": "Summary: ${1:Brief summary}\n"
+  },
+
+  "Key Takeaways": {
+    "prefix": "kt",
+    "body": [
+      "Key Takeaways:",
+      "1. ${1:First takeaway}",
+      "2. ${2:Second takeaway}",
+      "3. ${3:Third takeaway}",
+      ""
+    ]
+  },
+
+  "Quote": {
+    "prefix": "quote",
+    "body": ["> ${1:Quote}", "  - ${2:Author}", ""]
+  },
+
+  "Link": {
+    "prefix": "link",
+    "body": "${1:Title}: ${2:URL}"
+  },
+
+  "Reference": {
+    "prefix": "ref",
+    "body": "Reference: ${1:Source}"
+  },
+
+  "Separator": {
+    "prefix": "sep",
+    "body": "----------------------------------------"
+  },
+
+  "Section": {
+    "prefix": "sec",
+    "body": ["## ${1:Section}", "", "$0", ""]
+  },
+
+  "Checklist": {
+    "prefix": "cl",
+    "body": [
+      "- [ ] ${1:First item}",
+      "- [ ] ${2:Second item}",
+      "- [ ] ${3:Third item}"
+    ]
+  },
+
+  "Meeting Notes": {
+    "prefix": "meet",
+    "body": [
+      "## Meeting: ${1:Topic}",
+      "Date: $CURRENT_YEAR-$CURRENT_MONTH-$CURRENT_DATE",
+      "Participants: ${2:Names}",
+      "",
+      "### Discussion",
+      "- ${3:Point}",
+      "",
+      "### Decisions",
+      "- ${4:Decision}",
+      "",
+      "### Action Items",
+      "- [ ] $0",
+      ""
+    ]
+  },
+
+  "Follow Up": {
+    "prefix": "fu",
+    "body": "FOLLOW UP: ${1:Topic} - ${2:Next action}"
+  },
+
+  "Reflection": {
+    "prefix": "reflect",
+    "body": [
+      "What happened?",
+      "${1:Event}",
+      "",
+      "What did I learn?",
+      "${2:Lesson}",
+      "",
+      "What will I do differently?",
+      "$0"
+    ]
+  }
+}
