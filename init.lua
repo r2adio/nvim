@@ -2,8 +2,10 @@ require("set")
 require("autocmds")
 require("lsp")
 require("pack")
-require("colorscheme")
 require("remap")
+
+-- vim.cmd.colorscheme("habamax")
+vim.cmd("hi Normal guibg=#111214")
 
 require("vim._core.ui2").enable({
 	enable = true,

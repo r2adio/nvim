@@ -14,7 +14,6 @@ vim.pack.add({ "gh:tpope/vim-surround" })
 vim.pack.add({ "gh:lervag/wiki.vim" })
 vim.pack.add({ "gh:junegunn/fzf.vim" })
 vim.pack.add({ "gh:tpope/vim-dadbod", "gh:kristijanhusak/vim-dadbod-completion" })
-vim.pack.add({ "gh:slugbyte/lackluster.nvim" })
 
 -- local plugin
 -- vim.pack.add({ ("file://%s/projects/exec.nvim"):format(vim.env.HOME) })

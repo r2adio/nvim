@@ -8,5 +8,4 @@ local opts = { buffer = true, noremap = true, silent = true }
 -- NOTE: It allows me to easily set the branch i am pushing and any tracking
 -- needed if i did not set the branch up correctly
 -- keymap("n", "<leader>t", ":Git push -u origin ", opts)
-keymap("n", "ll", ":Git log --graph --decorate --oneline<cr>", opts)
-keymap("n", "la", ":Git log --graph --decorate --oneline --all<cr>", opts)
+keymap("n", "ll", ":Git log --oneline --graph --decorate --parents<cr>", opts)

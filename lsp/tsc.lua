@@ -22,7 +22,7 @@ return {
 		end
 		return vim.lsp.rpc.start({ cmd, "--lsp", "--stdio" }, dispatchers)
 	end,
-	filetypes = { "javascript", "javascriptreact", "typescript", "typescriptreact" },
+	filetypes = { "javascript", "javascriptreact", "typescript", "typescriptreact", "astro" },
 	root_dir = function(bufnr, on_dir)
 		-- The project root is where the LSP can be started from
 		-- As stated in the documentation above, this LSP supports monorepos and simple projects.
