@@ -4,8 +4,9 @@ require("lsp")
 require("pack")
 require("remap")
 
--- vim.cmd.colorscheme("habamax")
-vim.cmd("hi Normal guibg=#111214")
+vim.cmd.colorscheme("quiet")
+vim.api.nvim_set_hl(0, "Normal", { fg = "#bbbcc7", bg = "#111214" })
+vim.api.nvim_set_hl(0, "NormalFloat", { fg = "#bbbcc7", bg = "#111214" })
 
 require("vim._core.ui2").enable({
 	enable = true,

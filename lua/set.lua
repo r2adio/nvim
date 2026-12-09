@@ -47,7 +47,7 @@ vim.o.undofile = true
 vim.o.undodir = vim.fn.stdpath("state") .. "/undo"
 vim.o.updatetime = 300 -- faster completion (4000ms default)
 
-vim.o.colorcolumn = "100"
+-- vim.o.colorcolumn = "100"
 vim.o.virtualedit = "block" -- allow cursor in visual block empty areas
 vim.o.exrc = true -- add .nvmrc
 vim.o.secure = true -- not run unsafe cmds from .nvmrc

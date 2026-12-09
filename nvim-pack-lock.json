@@ -16,13 +16,13 @@
       "rev": "bb67084d8a22ecfe12406c7e9e29b99db382cd6d",
       "src": "gh:justinmk/guh.nvim"
     },
-    "image.nvim": {
-      "rev": "365e2ace0f619164ae6fd2f6f1d2807775dd6849",
-      "src": "gh:3rd/image.nvim"
-    },
     "mini.snippets": {
       "rev": "493cc4678488b6352b54fb722eda739014f65129",
       "src": "gh:nvim-mini/mini.snippets"
+    },
+    "mini.surround": {
+      "rev": "77f376bdebb3440ad13bc40b48062b29bccb7577",
+      "src": "gh:nvim-mini/mini.surround"
     },
     "neogen": {
       "rev": "23e7e9f883d01289ebd90e98025acc860ea26366",
@@ -52,13 +52,13 @@
       "rev": "8c65c6b02e8434e5360fc78097e489c05e899697",
       "src": "gh:kristijanhusak/vim-dadbod-completion"
     },
+    "vim-dirvish": {
+      "rev": "a92cb792b0246e757c5c1e86acee054d670a206d",
+      "src": "gh:justinmk/vim-dirvish"
+    },
     "vim-fugitive": {
       "rev": "3b753cf8c6a4dcde6edee8827d464ba9b8c4a6f0",
       "src": "gh:tpope/vim-fugitive"
-    },
-    "vim-surround": {
-      "rev": "3d188ed2113431cf8dac77be61b842acb64433d9",
-      "src": "gh:tpope/vim-surround"
     },
     "wiki.vim": {
       "rev": "3021bec65922dd571631ff3017003f2179a16ec1",
