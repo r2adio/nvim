@@ -1,16 +1,8 @@
 {
   "plugins": {
     "conform.nvim": {
-      "rev": "016802de402556da54c36bd7359b441266b01cdd",
+      "rev": "d016443b1275c990cb7b278777e1129ee403191f",
       "src": "gh:stevearc/conform.nvim"
-    },
-    "feed.nvim": {
-      "rev": "4d462877da4393510c6771da91c6bdfd0513f455",
-      "src": "gh:neo451/feed.nvim"
-    },
-    "fzf.vim": {
-      "rev": "fe5f1fd45418c1a4d905f44a59357008058cc789",
-      "src": "gh:junegunn/fzf.vim"
     },
     "guh.nvim": {
       "rev": "bb67084d8a22ecfe12406c7e9e29b99db382cd6d",
@@ -29,20 +21,24 @@
       "src": "gh:danymat/neogen"
     },
     "nvim-dap": {
-      "rev": "cfa2d58f4537aca6ca83e2de1a0d9f1491121264",
+      "rev": "844fb68fb8716fb85e68e133668f4f195ac7aa5f",
       "src": "gh:mfussenegger/nvim-dap"
     },
     "nvim-dap-view": {
-      "rev": "1c3b9cc295303fc173f24d442739a8557e23e987",
+      "rev": "f7ec1979b36bb5e580881505d2ab757cfc35278d",
       "src": "gh:igorlfs/nvim-dap-view"
     },
     "nvim-lint": {
-      "rev": "6bf29b9dbdad60b38b489b23309c22ba6d4c915a",
+      "rev": "232133d6aac0863e839abd81260c37da4c03f051",
       "src": "gh:mfussenegger/nvim-lint"
     },
     "nvim-treesitter": {
-      "rev": "ff9ed1238a7ddc18bdce65b5ef94e62b441fb5f1",
+      "rev": "194492ac65136f5ad94e1815624cc8c2c59851c1",
       "src": "gh:nvim-treesitter/nvim-treesitter"
+    },
+    "refactoring.nvim": {
+      "rev": "179db16c5e8a7fff09065cf5780ba68798125fea",
+      "src": "gh:ThePrimeagen/refactoring.nvim"
     },
     "vim-dadbod": {
       "rev": "6d1d41da4873a445c5605f2005ad2c68c99d8770",
@@ -52,16 +48,12 @@
       "rev": "8c65c6b02e8434e5360fc78097e489c05e899697",
       "src": "gh:kristijanhusak/vim-dadbod-completion"
     },
-    "vim-dirvish": {
-      "rev": "a92cb792b0246e757c5c1e86acee054d670a206d",
-      "src": "gh:justinmk/vim-dirvish"
-    },
     "vim-fugitive": {
       "rev": "3b753cf8c6a4dcde6edee8827d464ba9b8c4a6f0",
       "src": "gh:tpope/vim-fugitive"
     },
     "wiki.vim": {
-      "rev": "3021bec65922dd571631ff3017003f2179a16ec1",
+      "rev": "26d2939c0cc446819d4540fabddf79525b356bbf",
       "src": "gh:lervag/wiki.vim"
     }
   }

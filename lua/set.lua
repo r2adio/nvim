@@ -41,13 +41,11 @@ vim.o.guicursor = ""
 -- vim.o.guicursor = "a:block-blinkon500-blinkoff500"
 
 vim.o.wrap = false
-vim.o.conceallevel = 1 -- so that `` is visible in markdown files
+vim.o.conceallevel = 0 -- so that `` is visible in markdown files
 vim.o.laststatus = 3 -- always and ONLY the last window
 vim.o.undofile = true
 vim.o.undodir = vim.fn.stdpath("state") .. "/undo"
-vim.o.updatetime = 300 -- faster completion (4000ms default)
 
--- vim.o.colorcolumn = "100"
 vim.o.virtualedit = "block" -- allow cursor in visual block empty areas
 vim.o.exrc = true -- add .nvmrc
 vim.o.secure = true -- not run unsafe cmds from .nvmrc
@@ -69,18 +67,27 @@ vim.o.foldlevelstart = 99 -- applied only when opening a file
 vim.o.grepprg = "rg --vimgrep --no-heading --smart-case --hidden --glob '!.git'"
 vim.o.grepformat = "%f:%l:%c:%m"
 
--- modify search and path behavior
-vim.opt.path:append("**")
-vim.opt.wildignore:append({
-	"*/node_modules/*",
-	"*/dist/*",
-	"*/build/*",
-	"*/.git/*",
-	"*/.cache/*",
-	"*/.next/*",
-	"*.log",
-})
-vim.opt.iskeyword:append("-") -- treat hyphens as part of a word
+-- vim.o.findfunc = function(cmdarg)
+-- 	local files = vim.fn.systemlist({
+-- 		"rg",
+-- 		"--files",
+-- 		"--hidden",
+-- 		"-g",
+-- 		"!.git",
+-- 	})
+-- 	return vim.tbl_filter(function(file)
+-- 		return file:lower():find(cmdarg:lower(), 1, true) ~= nil
+-- 	end, files)
+-- end
+
+-- Use the "git ls-files" output
+vim.o.findfunc = function(cmdarg, cmdcomplete)
+	local fnames = vim.fn.systemlist("git ls-files")
+	return vim.tbl_filter(function(v)
+		return v:lower():find(cmdarg:lower(), 1, true) ~= nil
+	end, fnames)
+end
+-- vim.opt.iskeyword:append("-")
 
 vim.opt.diffopt = {
 	"internal",
@@ -101,7 +108,3 @@ vim.g.wiki_journal = {
 		monthly = "%Y/%m/summary",
 	},
 }
-
--- fzf.vim
-vim.g.fzf_layout = { down = "44%" }
-vim.g.fzf_vim = { options = "--no-footer", preview_window = {} }
