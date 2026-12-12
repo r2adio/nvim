@@ -13,6 +13,7 @@ vim.o.ignorecase = true
 vim.o.smartcase = true
 vim.o.smartindent = true
 vim.o.termguicolors = true
+vim.o.list = true
 
 vim.o.mouse = "" -- disable mouse support
 vim.o.pumheight = 15
@@ -68,19 +69,12 @@ vim.o.grepprg = "rg --vimgrep --no-heading --smart-case --hidden --glob '!.git'"
 vim.o.grepformat = "%f:%l:%c:%m"
 
 -- vim.o.findfunc = function(cmdarg)
--- 	local files = vim.fn.systemlist({
--- 		"rg",
--- 		"--files",
--- 		"--hidden",
--- 		"-g",
--- 		"!.git",
--- 	})
+-- 	local files = vim.fn.systemlist({ "rg", "--files", "--hidden", "-g", "!.git" })
 -- 	return vim.tbl_filter(function(file)
 -- 		return file:lower():find(cmdarg:lower(), 1, true) ~= nil
 -- 	end, files)
 -- end
 
--- Use the "git ls-files" output
 vim.o.findfunc = function(cmdarg, cmdcomplete)
 	local fnames = vim.fn.systemlist("git ls-files")
 	return vim.tbl_filter(function(v)
