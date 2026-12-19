@@ -32,14 +32,7 @@ vim.o.tabstop = 2 -- insert 2 spaces for a tab
 vim.o.cursorline = false
 vim.o.scrolloff = 8
 vim.o.numberwidth = 2 -- number column width (default 4)
-vim.o.guicursor = ""
--- vim.opt.guicursor = {
--- 	"n-v-c:hor20",
--- 	"i-ci:hor20",
--- 	"r-cr:hor20",
--- 	"o:hor20",
--- }
--- vim.o.guicursor = "a:block-blinkon500-blinkoff500"
+-- vim.o.guicursor = ""
 
 vim.o.wrap = false
 vim.o.conceallevel = 0 -- so that `` is visible in markdown files

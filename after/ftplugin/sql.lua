@@ -1,15 +1,9 @@
-vim.bo.omnifunc = "vim_dadbod_completion#omni"
+vim.opt_local.commentstring = "-- %s"
 
--- SQL comments
-vim.bo.commentstring = "-- %s"
+vim.opt_local.tabstop = 2
+vim.opt_local.shiftwidth = 2
+vim.opt_local.softtabstop = 2
+vim.opt_local.expandtab = true
 
-local opts = { buffer = true, silent = true }
-
--- Execute entire buffer
-vim.keymap.set("n", "yxal", "<Cmd>%DBExecRangeSQL<CR>", opts)
-
--- Execute current line
-vim.keymap.set("n", "yxx", "<Cmd>.,.DBExecRangeSQL<CR>", opts)
-
--- Execute visual selection
-vim.keymap.set("x", "<CR>", "<Plug>DBExecVisualSQL", { buffer = true })
+vim.opt_local.wrap = false
+vim.opt_local.cursorline = true

@@ -36,14 +36,6 @@
       "rev": "179db16c5e8a7fff09065cf5780ba68798125fea",
       "src": "gh:ThePrimeagen/refactoring.nvim"
     },
-    "vim-dadbod": {
-      "rev": "6d1d41da4873a445c5605f2005ad2c68c99d8770",
-      "src": "gh:tpope/vim-dadbod"
-    },
-    "vim-dadbod-completion": {
-      "rev": "8c65c6b02e8434e5360fc78097e489c05e899697",
-      "src": "gh:kristijanhusak/vim-dadbod-completion"
-    },
     "vim-fugitive": {
       "rev": "3b753cf8c6a4dcde6edee8827d464ba9b8c4a6f0",
       "src": "gh:tpope/vim-fugitive"

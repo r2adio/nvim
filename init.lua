@@ -20,9 +20,6 @@ require("vim._core.ui2").enable({
 	},
 })
 
-vim.cmd("packadd cfilter")
-vim.cmd("packadd nvim.difftool")
-vim.cmd("packadd nvim.undotree")
 vim.pack.add({ "gh:danymat/neogen" })
 vim.pack.add({ "gh:lervag/wiki.vim" })
 vim.pack.add({ "gh:justinmk/guh.nvim" })
@@ -32,7 +29,6 @@ vim.pack.add({ "gh:mfussenegger/nvim-lint" })
 vim.pack.add({ "gh:nvim-mini/mini.surround" })
 vim.pack.add({ "gh:ThePrimeagen/refactoring.nvim" })
 vim.pack.add({ "gh:nvim-treesitter/nvim-treesitter" })
-vim.pack.add({ "gh:tpope/vim-dadbod", "gh:kristijanhusak/vim-dadbod-completion" })
 -- vim.pack.add({ ("file://%s/projects/exec.nvim"):format(vim.env.HOME) }) -- local plugin
 
 -- vim.lsp setup
