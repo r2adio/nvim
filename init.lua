@@ -2,9 +2,9 @@ require("set")
 require("autocmds")
 require("snippets")
 
-vim.cmd.colorscheme("quiet")
+vim.cmd.colorscheme("habamax")
+vim.api.nvim_set_hl(0, "WinSeparator", { bg = "NONE" })
 vim.api.nvim_set_hl(0, "Normal", { fg = "#bbbcc7", bg = "#111214" })
-vim.api.nvim_set_hl(0, "NormalFloat", { fg = "#bbbcc7", bg = "#111214" })
 
 require("vim._core.ui2").enable({
 	enable = true,
@@ -32,9 +32,6 @@ vim.pack.add({ "gh:nvim-treesitter/nvim-treesitter" })
 -- vim.pack.add({ ("file://%s/projects/exec.nvim"):format(vim.env.HOME) }) -- local plugin
 
 -- vim.lsp setup
--- stylua: ignore
-vim.lsp.enable({ "clangd", "gopls", "zls", "lua_ls", "basedpyright", "tsc", "tailwind", "emmet_ls", "astro-ls", "tinymist" })
-vim.lsp.codelens.enable() -- use `grx` for available codelens
 vim.lsp.config("*", {
 	capabilities = {
 		textDocument = {
@@ -43,6 +40,8 @@ vim.lsp.config("*", {
 		},
 	},
 }) -- add capability to all clients
+vim.lsp.codelens.enable() -- use `grx` for available codelens
+vim.lsp.enable({ "basedpyright", "clangd", "lua_ls", "tsc" })
 
 -- disable netrw plugin
 vim.g.loaded_netrwPlugin = 1
@@ -57,8 +56,4 @@ vim.keymap.set("n", "<C-u>", "<C-u>zz")
 vim.keymap.set("n", "n", "nzzzv")
 vim.keymap.set("n", "N", "Nzzzv")
 vim.keymap.set("i", "<C-l>", "<Del>")
-vim.keymap.set("n", "<leader>tn", "<cmd>lua vim.cmd.edit(vim.fn.tempname())<cr>") -- temporary file
 vim.keymap.set({ "n", "x" }, "grc", vim.lsp.document_color.color_presentation)
-vim.keymap.set("n", "<leader>ih", function()
-	vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled())
-end)

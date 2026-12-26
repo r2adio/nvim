@@ -1,11 +1,15 @@
-vim.g.mapleader = " "
+-- vim.g.mapleader = " "
 vim.o.nu = true
 vim.o.relativenumber = true
 
-vim.o.autocomplete = true
+vim.opt.autocomplete = true
 vim.opt.complete = "o,.,w,b" -- omni func, current buffer, windows...
-vim.opt.completeopt = { "menu", "menuone", "noselect", "popup", "fuzzy", "noinsert" }
+vim.opt.completeopt = { "menuone", "noselect", "popup", "fuzzy", "preselect" }
 vim.opt.shortmess:append("c") -- reduce completion-related messages
+
+vim.opt.pumheight = 15
+vim.opt.pumborder = "none"
+vim.opt.winborder = "solid"
 
 vim.o.hlsearch = false
 vim.o.incsearch = true
@@ -14,11 +18,6 @@ vim.o.smartcase = true
 vim.o.smartindent = true
 vim.o.termguicolors = true
 vim.o.list = true
-
-vim.o.mouse = "" -- disable mouse support
-vim.o.pumheight = 15
-vim.o.pumborder = "none"
-vim.o.winborder = "single"
 
 vim.o.swapfile = false
 vim.o.backup = false
