@@ -2,10 +2,12 @@ local ts = vim.treesitter
 local api = vim.api
 
 local function expand_variables(text, vars)
-	return (text:gsub("{{(.-)}}", function(name)
-		name = vim.trim(name)
-		return vars[name] or ("{{" .. name .. "}}")
-	end))
+	return (
+		text:gsub("{{(.-)}}", function(name)
+			name = vim.trim(name)
+			return vars[name] or ("{{" .. name .. "}}")
+		end)
+	)
 end
 
 local function collect_variables(root, section, request)
