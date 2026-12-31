@@ -23,7 +23,6 @@ require("vim._core.ui2").enable({
 vim.pack.add({ "gh:danymat/neogen" })
 vim.pack.add({ "gh:lervag/wiki.vim" })
 vim.pack.add({ "gh:justinmk/guh.nvim" })
-vim.pack.add({ "gh:tpope/vim-fugitive" })
 vim.pack.add({ "gh:stevearc/conform.nvim" })
 vim.pack.add({ "gh:mfussenegger/nvim-lint" })
 vim.pack.add({ "gh:mfussenegger/nvim-dap" })

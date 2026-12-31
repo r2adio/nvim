@@ -36,10 +36,6 @@
       "rev": "179db16c5e8a7fff09065cf5780ba68798125fea",
       "src": "gh:ThePrimeagen/refactoring.nvim"
     },
-    "vim-fugitive": {
-      "rev": "3b753cf8c6a4dcde6edee8827d464ba9b8c4a6f0",
-      "src": "gh:tpope/vim-fugitive"
-    },
     "wiki.vim": {
       "rev": "26d2939c0cc446819d4540fabddf79525b356bbf",
       "src": "gh:lervag/wiki.vim"
